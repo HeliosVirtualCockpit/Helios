@@ -24,46 +24,42 @@ namespace GadrocsWorkshop.Helios.Gauges.F_16.AOA
     public class AOA : BaseGauge
     {
         private HeliosValue _angleOfAttack;
-        private HeliosValue _offFlag;
-        private GaugeImage _offFlagImage;
+        
         private GaugeNeedle _aoaNeedle;
-        private CalibrationPointCollectionDouble _tapeCalibration = new CalibrationPointCollectionDouble(-30d, -600d, 30d, 600d);
+        private CalibrationPointCollectionDouble _tapeCalibration;
 
         public AOA()
             : base("AOA", new Size(220, 452))
         {
-            _aoaNeedle = new GaugeNeedle("{F-16C}/Gauges/AOA/aoa_tape.xaml", new Point(110, 226), new Size(130, 1482), new Point(65, 741));
+            _tapeCalibration = new CalibrationPointCollectionDouble(1d, -700d, -1d, 885d);
+            _tapeCalibration.Add(new CalibrationPointDouble(0d, 0d));
+            _tapeCalibration.Add(new CalibrationPointDouble(-0.81d, 700));
+
+
+            _aoaNeedle = new GaugeNeedle("{F-16C}/Gauges/AOA/aoa_tape.xaml", new Point(110, 226), new Size(130, 2048), new Point(65, 1024));
             _aoaNeedle.Clip = new RectangleGeometry(new Rect(55d, 86d, 130d, 280d));
             Components.Add(_aoaNeedle);
 
-            _offFlagImage = new GaugeImage("{F-16C}/Gauges/AOA/aoa_off_flag.xaml", new Rect(55d, 84d, 110d, 282d));
-            _offFlagImage.IsHidden = true;
-            Components.Add(_offFlagImage);
+           
 
             Components.Add(new GaugeImage("{F-16C}/Gauges/AOA/aoa_faceplate.xaml", new Rect(0, 0, 220, 452)));
 
             Components.Add(new GaugeImage("{F-16C}/Gauges/AOA/aoa_bezel.png", new Rect(0, 0, 220, 452)));
 
-            _offFlag = new HeliosValue(this, new BindingValue(false), "", "off flag", "Indicates whether the off flag is displayed.", "True if displayed.", BindingValueUnits.Boolean);
-            _offFlag.Execute += new HeliosActionHandler(OffFlag_Execute);
-            Actions.Add(_offFlag);
+            
 
-            _angleOfAttack = new HeliosValue(this, new BindingValue(0d), "", "angle of attack", "Current angle of attack", "", BindingValueUnits.Degrees);
+            _angleOfAttack = new HeliosValue(this, new BindingValue(0d), "", "angle of attack", "Current angle of attack", "", BindingValueUnits.Numeric);
             _angleOfAttack.Execute += new HeliosActionHandler(AngleOfAttack_Execute);
             Actions.Add(_angleOfAttack);
             Values.Add(_angleOfAttack);
         }
 
-        void OffFlag_Execute(object action, HeliosActionEventArgs e)
-        {
-            _offFlag.SetValue(e.Value, e.BypassCascadingTriggers);
-            _offFlagImage.IsHidden = !e.Value.BoolValue;
-        }
+       
 
-        void AngleOfAttack_Execute(object action, HeliosActionEventArgs e)
+        private void AngleOfAttack_Execute(object action, HeliosActionEventArgs e)
         {
             _angleOfAttack.SetValue(e.Value, e.BypassCascadingTriggers);
-            _aoaNeedle.VerticalOffset = _tapeCalibration.Interpolate(_angleOfAttack.Value.DoubleValue);
+            _aoaNeedle.VerticalOffset = -_tapeCalibration.Interpolate(_angleOfAttack.Value.DoubleValue);
         }
     }
 }
