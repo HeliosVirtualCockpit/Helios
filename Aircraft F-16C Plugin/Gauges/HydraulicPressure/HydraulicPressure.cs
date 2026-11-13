@@ -30,16 +30,19 @@ namespace GadrocsWorkshop.Helios.Gauges.F_16.HydraulicPressure
             : base("Hydraulic Pressure", new Size(360, 360))
         {
             _needleCalibration = new CalibrationPointCollectionDouble(0d, 0d, 4000d, 320d);
+            _needleCalibration.Add(new CalibrationPointDouble(1200d, 80d));
+            _needleCalibration.Add(new CalibrationPointDouble(1980d, 160d));
+            _needleCalibration.Add(new CalibrationPointDouble(2780d, 240d));
 
             Components.Add(new GaugeImage("{F-16C}/Gauges/HydraulicPressure/hydraulic_faceplate.xaml", new Rect(30d, 30d, 300d, 300d)));
 
-            _needle = new GaugeNeedle("{F-16C}/Gauges/HydraulicPressure/hydraulic_needle.xaml", new Point(180d, 180d), new Size(60d, 144d), new Point(30d, 114d), 110d);
+            _needle = new GaugeNeedle("{F-16C}/Gauges/HydraulicPressure/hydraulic_needle.xaml", new Point(180d, 180d), new Size(80d, 154d), new Point(40d, 114d), 110d);
             _needle.Rotation = _needleCalibration.Interpolate(0);
             Components.Add(_needle);
 
             Components.Add(new GaugeImage("{F-16C}/Gauges/Common/f16_engine_bezel.png", new Rect(0d, 0d, 360d, 360d)));
 
-            _hydraulicPressure = new HeliosValue(this, new BindingValue(0d), "", "hydraulic pressure", "Current hydraulic pressure.", "Numeric Value (0-5000)", BindingValueUnits.Numeric);
+            _hydraulicPressure = new HeliosValue(this, new BindingValue(0d), "", "hydraulic pressure", "Current hydraulic pressure.", "PSI Value (0-4000)", BindingValueUnits.PoundsPerSquareInch);
             _hydraulicPressure.Execute += new HeliosActionHandler(HydraulicPressure_Execute);
             Actions.Add(_hydraulicPressure);
         }
