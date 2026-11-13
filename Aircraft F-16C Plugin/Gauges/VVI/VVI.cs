@@ -23,44 +23,44 @@ namespace GadrocsWorkshop.Helios.Gauges.F_16.VVI
     [HeliosControl("Helios.F16.VVI", "VVI", "F-16", typeof(GaugeRenderer), HeliosControlFlags.NotShownInUI)]
     public class VVI : BaseGauge
     {
-        private HeliosValue _offFlag;
+      
         private HeliosValue _verticalVelocity;
-        private GaugeImage _offFlagImage;
+    
         private GaugeNeedle _vviTape;
-        private CalibrationPointCollectionDouble _tapeCalibration = new CalibrationPointCollectionDouble(-6000d, -600d, 6000d, 600d);
+        private CalibrationPointCollectionDouble _tapeCalibration;
+        
 
         public VVI()
             : base("VVI", new Size(220, 452))
         {
-            _vviTape = new GaugeNeedle("{F-16C}/Gauges/VVI/vvi_tape.xaml", new Point(110, 226), new Size(130, 1960), new Point(65, 980));
+            _tapeCalibration = new CalibrationPointCollectionDouble(-1d, 960d, 1d, -740d);
+            _tapeCalibration.Add(new CalibrationPointDouble(0d, 0d));
+            _tapeCalibration.Add(new CalibrationPointDouble(-0.77d, 742));
+
+            
+
+
+            _vviTape = new GaugeNeedle("{F-16C}/Gauges/VVI/vvi_tape.xaml", new Point(110, 226), new Size(102, 2254), new Point(51, 1046));
             _vviTape.Clip = new RectangleGeometry(new Rect(55d, 86d, 130d, 280d));
             Components.Add(_vviTape);
 
-            _offFlagImage = new GaugeImage("{F-16C}/Gauges/VVI/vvi_off_flag.xaml", new Rect(55d, 84d, 111d, 282d));
-            _offFlagImage.IsHidden = true;
-            Components.Add(_offFlagImage);
+           
 
             Components.Add(new GaugeImage("{F-16C}/Gauges/VVI/vvi_faceplate.xaml", new Rect(0, 0, 220, 452)));
 
             Components.Add(new GaugeImage("{F-16C}/Gauges/VVI/vvi_bezel.png", new Rect(0, 0, 220, 452)));
 
-            _offFlag = new HeliosValue(this, new BindingValue(false), "", "off flag", "Indicates whether the off flag is displayed.", "True if displayed.", BindingValueUnits.Boolean);
-            _offFlag.Execute += new HeliosActionHandler(OffFlag_Execute);
-            Actions.Add(_offFlag);
+         
 
-            _verticalVelocity = new HeliosValue(this, new BindingValue(0d), "", "vertical velocity", "Current", "", BindingValueUnits.FeetPerMinute);
+            _verticalVelocity = new HeliosValue(this, new BindingValue(0d), "", "vertical velocity", "Current", "", BindingValueUnits.Numeric);
             _verticalVelocity.Execute += new HeliosActionHandler(VerticalVelocity_Execute);
             Actions.Add(_verticalVelocity);
             Values.Add(_verticalVelocity);
         }
 
-        void OffFlag_Execute(object action, HeliosActionEventArgs e)
-        {
-            _offFlag.SetValue(e.Value, e.BypassCascadingTriggers);
-            _offFlagImage.IsHidden = !e.Value.BoolValue;
-        }
+    
 
-        void VerticalVelocity_Execute(object action, HeliosActionEventArgs e)
+        private void VerticalVelocity_Execute(object action, HeliosActionEventArgs e)
         {
             _verticalVelocity.SetValue(e.Value, e.BypassCascadingTriggers);
             _vviTape.VerticalOffset = -_tapeCalibration.Interpolate(_verticalVelocity.Value.DoubleValue);
