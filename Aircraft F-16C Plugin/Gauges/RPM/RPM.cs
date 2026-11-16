@@ -29,23 +29,24 @@ namespace GadrocsWorkshop.Helios.Gauges.F_16.RPM
         public RPM()
             : base("RPM", new Size(360, 360))
         {
-            _needleCalibration = new CalibrationPointCollectionDouble(0d, 0d, 110d, 337.5d);
-            _needleCalibration.Add(new CalibrationPointDouble(60d, 108d));
+            _needleCalibration = new CalibrationPointCollectionDouble(0d, -5.4d, 110d, 319.2d);
+            _needleCalibration.Add(new CalibrationPointDouble(70.202d, 203.5d));
+            _needleCalibration.Add(new CalibrationPointDouble(85.778d, 250d));
 
             Components.Add(new GaugeImage("{F-16C}/Gauges/RPM/rpm_faceplate.xaml", new Rect(30d, 30d, 300d, 300d)));
 
-            _needle = new GaugeNeedle("{F-16C}/Gauges/RPM/rpm_needle.xaml", new Point(180d, 180d), new Size(60d, 144d), new Point(30d, 114d));
+            _needle = new GaugeNeedle("{F-16C}/Gauges/RPM/rpm_needle.xaml", new Point(180d, 180d), new Size(62d, 149d), new Point(32d, 117d));
+            _needle.Rotation = _needleCalibration.Interpolate(0d);
             Components.Add(_needle);
 
             Components.Add(new GaugeImage("{F-16C}/Gauges/Common/f16_engine_bezel.png", new Rect(0d, 0d, 360d, 360d)));
 
             _rpm = new HeliosValue(this, new BindingValue(0d), "", "rpm", "Current RPM of the engine.", "", BindingValueUnits.RPMPercent);
-            _rpm.SetValue(new BindingValue(29.92), true);
             _rpm.Execute += new HeliosActionHandler(RPM_Execute);
             Actions.Add(_rpm);
         }
 
-        void RPM_Execute(object action, HeliosActionEventArgs e)
+        private void RPM_Execute(object action, HeliosActionEventArgs e)
         {
             _needle.Rotation = _needleCalibration.Interpolate(e.Value.DoubleValue);
         }
