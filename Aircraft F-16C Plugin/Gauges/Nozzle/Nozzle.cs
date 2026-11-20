@@ -29,18 +29,18 @@ namespace GadrocsWorkshop.Helios.Gauges.F_16.Nozzle
         public Nozzle()
             : base("Nozzle", new Size(360, 360))
         {
-            _needleCalibration = new CalibrationPointCollectionDouble(0d, 0d, 100d, 280d);
+            _needleCalibration = new CalibrationPointCollectionDouble(0d, 0d, 103d, 233d);
+            _needleCalibration.Add(new CalibrationPointDouble(92.7d, 226.5d));
 
             Components.Add(new GaugeImage("{F-16C}/Gauges/Nozzle/nozzle_faceplate.xaml", new Rect(30d, 30d, 300d, 300d)));
 
-            _needle = new GaugeNeedle("{F-16C}/Gauges/Nozzle/nozzle_needle.xaml", new Point(180d, 180d), new Size(60d, 144d), new Point(30d, 114d), 40d);
+            _needle = new GaugeNeedle("{F-16C}/Gauges/Nozzle/nozzle_needle.xaml", new Point(180d, 180d), new Size(62d, 149d), new Point(31d, 118d), 67d);
             _needle.Rotation = _needleCalibration.Interpolate(0);
             Components.Add(_needle);
 
             Components.Add(new GaugeImage("{F-16C}/Gauges/Common/f16_engine_bezel.png", new Rect(0d, 0d, 360d, 360d)));
 
-            _nozzlePosition = new HeliosValue(this, new BindingValue(0d), "", "nozzle position", "Current afterburner nozzel position.", "Percent open (0-100)", BindingValueUnits.Numeric);
-            _nozzlePosition.SetValue(new BindingValue(29.92), true);
+            _nozzlePosition = new HeliosValue(this, new BindingValue(0d), "", "nozzle position", "Current afterburner nozzle position.", "Percent open (0-103)", BindingValueUnits.Numeric);
             _nozzlePosition.Execute += new HeliosActionHandler(NozzlePosition_Execute);
             Actions.Add(_nozzlePosition);
         }
