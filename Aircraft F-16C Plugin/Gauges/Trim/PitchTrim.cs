@@ -29,7 +29,7 @@ namespace GadrocsWorkshop.Helios.Gauges.F_16.Trim
         public PitchTrim()
             : base("Trim", new Size(200, 100))
         {
-            _needleCalibration = new CalibrationPointCollectionDouble(-0.5d, -90d, 0.5d, 90d);
+            _needleCalibration = new CalibrationPointCollectionDouble(-1d, -82d, 1d, 82d);
             _needleCalibration.Add(new CalibrationPointDouble(60d, 108d));
 
             Components.Add(new GaugeImage("{F-16C}/Gauges/Trim/pitchtrim_faceplate.xaml", new Rect(0d, 0d, 200d, 100d)));
@@ -38,7 +38,7 @@ namespace GadrocsWorkshop.Helios.Gauges.F_16.Trim
             //_needle.Clip = new RectangleGeometry(new Rect(0d, 0d, 199d, 99d));
             Components.Add(_needle);
 
-            _trim = new HeliosValue(this, new BindingValue(0d), "", "pitch trim", "Current amount of pitch trim currently set.", "(-0.5 to 0.5)", BindingValueUnits.Numeric);
+            _trim = new HeliosValue(this, new BindingValue(0d), "", "pitch trim", "Current amount of pitch trim currently set.", "(-1.0 to 1.0)", BindingValueUnits.Numeric);
             _trim.SetValue(new BindingValue(29.92), true);
             _trim.Execute += new HeliosActionHandler(Trim_Execute);
             Actions.Add(_trim);
