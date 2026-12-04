@@ -155,11 +155,11 @@ namespace GadrocsWorkshop.Helios.Gauges.F_16.ADI
             _offFlag.Execute += new HeliosActionHandler(OffFlag_Execute);
             Actions.Add(_offFlag);
 
-            _gsFlag = new HeliosValue(this, new BindingValue(false), "", "loc flag", "Indicates whether the loc flag is displayed.", "True if displayed.", BindingValueUnits.Boolean);
+            _gsFlag = new HeliosValue(this, new BindingValue(false), "", "gs flag", "Indicates whether the gs flag is displayed.", "True if displayed.", BindingValueUnits.Boolean);
             _gsFlag.Execute += new HeliosActionHandler(GsFlag_Execute);
             Actions.Add(_gsFlag);
 
-            _locFlag = new HeliosValue(this, new BindingValue(false), "", "gs flag", "Indicates whether the gs flag is displayed.", "True if displayed.", BindingValueUnits.Boolean);
+            _locFlag = new HeliosValue(this, new BindingValue(false), "", "loc flag", "Indicates whether the loc flag is displayed.", "True if displayed.", BindingValueUnits.Boolean);
             _locFlag.Execute += new HeliosActionHandler(LocFlag_Execute);
             Actions.Add(_locFlag);
 
