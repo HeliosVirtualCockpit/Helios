@@ -142,8 +142,21 @@ namespace GadrocsWorkshop.Helios.Interfaces.DCS.Common
 
             if(_exposeUnscaledValue)
             {
+                string valueRange = "";
+                if(CalibratedScale != null) {
+                   
+                    string min = CalibratedScale.MinimumInputValue.ToString(CultureInfo.InvariantCulture);
+                    string max = CalibratedScale.MaximumInputValue.ToString(CultureInfo.InvariantCulture);
+                    valueRange = $"{min} to {max}";
+                }
+                else
+                {
+                    string min = (-1 * Scale).ToString(CultureInfo.InvariantCulture);
+                    string max = (1 * Scale).ToString(CultureInfo.InvariantCulture);
+                    valueRange = $"{min} to {max}";
+                }
                 _valueUnscaled = new HeliosValue(SourceInterface, BindingValue.Empty, SerializedDeviceName, $"{SerializedFunctionName} (Unscaled)",
-                    $"{CalibratedScale.MinimumInputValue} to {CalibratedScale.MaximumInputValue}", "unscaled value as sent from DCS", BindingValueUnits.Numeric);
+                    valueRange, "unscaled value as sent from DCS", BindingValueUnits.Numeric);
                 Values.Add(_valueUnscaled);
                 Triggers.Add(_valueUnscaled);
             }
