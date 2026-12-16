@@ -30,8 +30,9 @@ namespace GadrocsWorkshop.Helios.Gauges.F_16.FTIT
             : base("FTIT", new Size(360, 360))
         {
             _needleCalibration = new CalibrationPointCollectionDouble(226d, 0d, 1200d, 342d);
-            _needleCalibration.Add(new CalibrationPointDouble(541d, 90d));
-            _needleCalibration.Add(new CalibrationPointDouble(1145d, 306d));
+            _needleCalibration.Add(new CalibrationPointDouble(541d, 89d));
+            _needleCalibration.Add(new CalibrationPointDouble(730d, 156d));
+            _needleCalibration.Add(new CalibrationPointDouble(1135d, 306d));
 
             Components.Add(new GaugeImage("{F-16C}/Gauges/FTIT/ftit_faceplate.xaml", new Rect(30d, 30d, 300d, 300d)));
 
