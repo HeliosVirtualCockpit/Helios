@@ -21,7 +21,7 @@
             <Canvas.RenderTransform>
               <MatrixTransform Matrix="1,0,0,1,-65,-1337" />
             </Canvas.RenderTransform>
-            <Path Data="F0 M 0,-0.181 L 130,-0.181 L 130,1336.999 L 0,1336.999 Z" Fill="#FFC7D8FB" />
+                        <Path Data="F0 M 0,-0.181 L 130,-0.181 L 130,1336.999 L 0,1336.999 Z" Fill="#FFA8C9D6" />
           </Canvas>
           <Canvas>
             <Canvas.RenderTransform>
@@ -33,7 +33,7 @@
             <Canvas.RenderTransform>
               <MatrixTransform Matrix="1,0,0,1,-65,-1337" />
             </Canvas.RenderTransform>
-            <Path Data="F0 M 101.307,1348.24 L 0,1348.24 L 0,1325.16 L 127.918,1325.16 L 127.918,1348.24 L 127.641,1348.24 L 127.641,2325.57 L 101.307,2325.57 L 101.307,1348.24 Z" Fill="#FFC7D8FB" />
+                        <Path Data="F0 M 101.307,1348.24 L 0,1348.24 L 0,1325.16 L 127.918,1325.16 L 127.918,1348.24 L 127.641,1348.24 L 127.641,2325.57 L 101.307,2325.57 L 101.307,1348.24 Z" Fill="#FFA8C9D6" />
           </Canvas>
           <Canvas>
             <Canvas.RenderTransform>
