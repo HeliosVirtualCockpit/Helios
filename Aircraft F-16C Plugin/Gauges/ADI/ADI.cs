@@ -85,7 +85,7 @@ namespace GadrocsWorkshop.Helios.Gauges.F_16.ADI
             Components.Add(_ilsHorizontalNeedle);
 
             _ilsVerticalNeedle = new GaugeNeedle("{F-16C}/Gauges/ADI/Viper-ADI-Vertical-GS.xaml", new Point(175d, 175d), new Size(299.778d * scale, 7.500d * scale), new Point(182.515d * scale, (3.750d * scale) / 2d));
-            _ilsVerticalNeedle.VerticalOffset = _ilsCalibration.Interpolate(-1d);
+            _ilsVerticalNeedle.VerticalOffset = -_ilsCalibration.Interpolate(-1d);
             Components.Add(_ilsVerticalNeedle);
 
             Components.Add(new GaugeImage("{F-16C}/Gauges/ADI/Viper-ADI-Inner_Ring.xaml", new Rect(0d, 0d, 315.000d, 333.000d)));
@@ -127,11 +127,11 @@ namespace GadrocsWorkshop.Helios.Gauges.F_16.ADI
                 gc.EffectsExclusion = this.EffectsExclusion;
             }
 
-            _pitch = new HeliosValue(this, new BindingValue(0d), "", "pitch", "Current pitch of the aircraft.", "(0 - 360)", BindingValueUnits.Degrees);
+            _pitch = new HeliosValue(this, new BindingValue(0d), "", "pitch", "Current pitch of the aircraft.", "(-90 to 90)", BindingValueUnits.Degrees);
             _pitch.Execute += new HeliosActionHandler(Pitch_Execute);
             Actions.Add(_pitch);
 
-            _roll = new HeliosValue(this, new BindingValue(0d), "", "roll", "Current roll of the aircraft.", "(0 - 360)", BindingValueUnits.Degrees);
+            _roll = new HeliosValue(this, new BindingValue(0d), "", "roll", "Current roll of the aircraft.", "(180 to -180)", BindingValueUnits.Degrees);
             _roll.Execute += new HeliosActionHandler(Roll_Execute);
             Actions.Add(_roll);
 
@@ -211,7 +211,7 @@ namespace GadrocsWorkshop.Helios.Gauges.F_16.ADI
         void ILSVertical_Execute(object action, HeliosActionEventArgs e)
         {
             _ilsVertical.SetValue(e.Value, e.BypassCascadingTriggers);
-            _ilsVerticalNeedle.VerticalOffset = _ilsCalibration.Interpolate(e.Value.DoubleValue);
+            _ilsVerticalNeedle.VerticalOffset = -_ilsCalibration.Interpolate(e.Value.DoubleValue);
         }
 
         void ILSHorizontal_Execute(object action, HeliosActionEventArgs e)
@@ -227,8 +227,8 @@ namespace GadrocsWorkshop.Helios.Gauges.F_16.ADI
 
         void Roll_Execute(object action, HeliosActionEventArgs e)
         {
-            _ball.Z = -e.Value.DoubleValue;
-            _rollNeedle.Rotation = e.Value.DoubleValue;
+            _ball.Z = e.Value.DoubleValue;
+            _rollNeedle.Rotation = -e.Value.DoubleValue;
         }
         void Rotation_Execute(object action, HeliosActionEventArgs e)
         {

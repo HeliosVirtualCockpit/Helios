@@ -58,7 +58,7 @@ namespace GadrocsWorkshop.Helios.Gauges.F_16.ADI
             _ball.Clip = new EllipseGeometry(new Point(175d, 175d), 113d, 113d);
             Components.Add(_ball);
 
-            _ilsCalibration = new CalibrationPointCollectionDouble(-1d, -116d, 1d, 116d);
+            _ilsCalibration = new CalibrationPointCollectionDouble(-1d, 116d, 1d, -116d);
 
             _ilsHorizontalNeedle = new GaugeNeedle("{F-16C}/Gauges/ADI/adi_ils_bar.xaml", new Point(175d, 175d), new Size(189d, 6d), new Point(95d, 4d), 90d);
             _ilsHorizontalNeedle.VerticalOffset = _ilsCalibration.Interpolate(1d);
@@ -120,11 +120,11 @@ namespace GadrocsWorkshop.Helios.Gauges.F_16.ADI
             _locFlag.Execute += new HeliosActionHandler(LocFlag_Execute);
             Actions.Add(_locFlag);
 
-            _pitch = new HeliosValue(this, new BindingValue(0d), "", "pitch", "Current ptich of the aircraft.", "(0 - 360)", BindingValueUnits.Degrees);
+            _pitch = new HeliosValue(this, new BindingValue(0d), "", "pitch", "Current ptich of the aircraft.", "(-90 to 90)", BindingValueUnits.Degrees);
             _pitch.Execute += new HeliosActionHandler(Pitch_Execute);
             Actions.Add(_pitch);
 
-            _roll = new HeliosValue(this, new BindingValue(0d), "", "roll", "Current roll of the aircraft.", "(0 - 360)", BindingValueUnits.Degrees);
+            _roll = new HeliosValue(this, new BindingValue(0d), "", "roll", "Current roll of the aircraft.", "(180 to -180", BindingValueUnits.Degrees);
             _roll.Execute += new HeliosActionHandler(Roll_Execute);
             Actions.Add(_roll);
 
