@@ -29,7 +29,7 @@ namespace GadrocsWorkshop.Helios.Gauges.F_16.Trim
         public RollTrim()
             : base("Trim", new Size(100, 200))
         {
-            _needleCalibration = new CalibrationPointCollectionDouble(-0.5d, -90d, 0.5d, 90d);
+            _needleCalibration = new CalibrationPointCollectionDouble(-1d, 82d, 1d, -82d);
             _needleCalibration.Add(new CalibrationPointDouble(60d, 108d));
 
             Components.Add(new GaugeImage("{F-16C}/Gauges/Trim/rolltrim_faceplate.xaml", new Rect(0d, 0d, 100d, 200d)));
@@ -38,7 +38,7 @@ namespace GadrocsWorkshop.Helios.Gauges.F_16.Trim
             //_needle.Clip = new RectangleGeometry(new Rect(0d, 0d, 100d, 200d));
             Components.Add(_needle);
 
-            _trim = new HeliosValue(this, new BindingValue(0d), "", "roll trim", "Current amount of roll trim currently set.", "(-0.5 to 0.5)", BindingValueUnits.Numeric);
+            _trim = new HeliosValue(this, new BindingValue(0d), "", "roll trim", "Current amount of roll trim currently set.", "(-1.0 to 1.0)", BindingValueUnits.Numeric);
             _trim.SetValue(new BindingValue(29.92), true);
             _trim.Execute += new HeliosActionHandler(Trim_Execute);
             Actions.Add(_trim);

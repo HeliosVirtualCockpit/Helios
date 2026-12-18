@@ -29,11 +29,11 @@ namespace GadrocsWorkshop.Helios.Gauges.F_16.OilPressure
         public OilPressure()
             : base("Oil Pressure", new Size(360, 360))
         {
-            _needleCalibration = new CalibrationPointCollectionDouble(0d, 0d, 100d, 320d);
+            _needleCalibration = new CalibrationPointCollectionDouble(0d, 0d, 100d, 322d);
 
             Components.Add(new GaugeImage("{F-16C}/Gauges/OilPressure/oil_faceplate.xaml", new Rect(30d, 30d, 300d, 300d)));
 
-            _needle = new GaugeNeedle("{F-16C}/Gauges/OilPressure/oil_needle.xaml", new Point(180d, 180d), new Size(60d, 144d), new Point(30d, 114d), 110d);
+            _needle = new GaugeNeedle("{F-16C}/Gauges/OilPressure/oil_needle.xaml", new Point(180d, 180d), new Size(92d, 162d), new Point(46d, 116d), 110d);
             _needle.Rotation = _needleCalibration.Interpolate(0);
             Components.Add(_needle);
 

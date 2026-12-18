@@ -1,2 +1,38 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<Canvas xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" Name="svg2" Width="60" Height="144"><Canvas.Resources/><Canvas Name="layer4"><Canvas><Canvas.RenderTransform><TransformGroup><!--g--><TranslateTransform X="-120" Y="-36.288699"/></TransformGroup></Canvas.RenderTransform><Path xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" Name="path4768" Fill="#FFFFFFFF" Stroke="#FF000000" StrokeThickness="1" StrokeMiterLimit="4" Data="m 151.5 97.494793 20.78912 36.007807 -41.57824 0 z"><!--path--><Path.RenderTransform><MatrixTransform Matrix="1,0,0,2.6770809,-1.4887336,-223.89466"/></Path.RenderTransform></Path><Path xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" Name="path4764" Fill="#FF232323" Stroke="#FF000000" StrokeThickness="1" StrokeMiterLimit="4" Data="m 179.5 150 c 0 16.2924 -13.2076 29.5 -29.5 29.5 -16.2924 0 -29.5 -13.2076 -29.5 -29.5 0 -16.2924 13.2076 -29.5 29.5 -29.5 16.2924 0 29.5 13.2076 29.5 29.5 z"/></Canvas></Canvas></Canvas>
+<Canvas xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+         xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+         Width="62" Height="149">
+  <Canvas Width="62" Height="149">
+    <Canvas.Clip>
+      <RectangleGeometry Rect="0,0,62,149" />
+    </Canvas.Clip>
+    <Canvas>
+      <Canvas.RenderTransform>
+        <MatrixTransform Matrix="1.03333,0,0,0.986755,-345.133,-32.5629" />
+      </Canvas.RenderTransform>
+      <Canvas>
+        <Canvas.Clip>
+          <RectangleGeometry Rect="334,33,60,151" />
+        </Canvas.Clip>
+        <Canvas>
+          <Canvas.RenderTransform>
+            <MatrixTransform Matrix="0.888283,0,0,0.930213,333.556,32.5349" />
+          </Canvas.RenderTransform>
+          <Path Data="F1 M 24.916,44.508 L 24.916,87.797 L 44.084,87.797 L 44.084,44.508 L 35.64,0.5 L 33.36,0.5 L 24.916,44.508 Z" Fill="#FFF1F1F1" />
+          <Path Data="F0 M 24.916,44.508 L 33.36,0.5 L 35.64,0.5 L 44.084,44.508 L 44.084,87.797 L 24.916,87.797 L 24.916,44.508 Z M 25.263,44.541 L 25.263,87.45 L 43.737,87.45 L 43.737,44.541 L 35.354,0.847 L 33.646,0.847 L 25.263,44.541 Z" Fill="#FF000000" />
+        </Canvas>
+        <Canvas>
+          <Canvas.RenderTransform>
+            <MatrixTransform Matrix="0.888283,0,0,0.930213,333.556,27.4678" />
+          </Canvas.RenderTransform>
+          <Path Data="F0 M 24.916,87.703 L 44.084,87.703 L 44.084,104.526 L 24.916,104.526 Z" Fill="#FF191919" />
+        </Canvas>
+        <Canvas>
+          <Canvas.RenderTransform>
+            <MatrixTransform Matrix="0.888283,0,0,0.930213,333.556,32.5349" />
+          </Canvas.RenderTransform>
+          <Path Data="F1 M 34.5,94.483 C 15.722,94.483 0.5,109.713 0.5,128.5 C 0.5,147.287 15.722,162.517 34.5,162.517 C 53.278,162.517 68.5,147.287 68.5,128.5 C 68.5,109.713 53.278,94.483 34.5,94.483 Z" Fill="#FF191919" />
+        </Canvas>
+      </Canvas>
+    </Canvas>
+  </Canvas>
+</Canvas>

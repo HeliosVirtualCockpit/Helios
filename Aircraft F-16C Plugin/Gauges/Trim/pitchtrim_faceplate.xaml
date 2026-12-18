@@ -1,2 +1,149 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<Canvas xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" Name="svg2" Width="201" Height="102"><Canvas.Resources/><Canvas Name="layer1"><Canvas><Canvas.RenderTransform><TransformGroup><!--g--><TranslateTransform X="50.48719" Y="-901.86219"/></TransformGroup></Canvas.RenderTransform><Path xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" Name="path2985" Fill="#FF141414" Stroke="#FF141414" StrokeThickness="2" StrokeMiterLimit="4" Data="m -49.50001 50.50001 c 0 55.22848 44.54767 100 99.5 100 54.95232 0 99.50002 -44.77152 99.50002 -100 l -199.00002 0 z"><!--path--><Path.RenderTransform><TranslateTransform X="0" Y="852.36218"/></Path.RenderTransform></Path><Path xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" Name="path3760" Fill="#FFFFFFFF" Stroke="#FFFFFFFF" StrokeThickness="2" StrokeMiterLimit="4" Data="m -31 55.5 a 6.5 6.5 0 1 1 -13 0 6.5 6.5 0 1 1 13 0 z"><!--path--><Path.RenderTransform><MatrixTransform Matrix="0,-1,1,0,-6.00001,954.36219"/></Path.RenderTransform></Path><Path xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" Name="path3762" Fill="#FFFFFFFF" Stroke="#FFFFFFFF" StrokeThickness="2" StrokeMiterLimit="4" Data="m -31 55.5 a 6.5 6.5 0 1 1 -13 0 6.5 6.5 0 1 1 13 0 z"><!--path--><Path.RenderTransform><MatrixTransform Matrix="0,-1,1,0,-45.00001,945.86219"/></Path.RenderTransform></Path><Path xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" Name="path3764" Fill="#FFFFFFFF" Stroke="#FFFFFFFF" StrokeThickness="2" StrokeMiterLimit="4" Data="m -31 55.5 a 6.5 6.5 0 1 1 -13 0 6.5 6.5 0 1 1 13 0 z"><!--path--><Path.RenderTransform><MatrixTransform Matrix="0,-1,1,0,-76.50001,920.36219"/></Path.RenderTransform></Path><Path xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" Name="path3766" Fill="#FFFFFFFF" Stroke="#FFFFFFFF" StrokeThickness="2" StrokeMiterLimit="4" Data="m -31 55.5 a 6.5 6.5 0 1 1 -13 0 6.5 6.5 0 1 1 13 0 z"><!--path--><Path.RenderTransform><MatrixTransform Matrix="0,-1,1,0,-93.50001,884.36219"/></Path.RenderTransform></Path><Path xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" Name="path3774" Fill="#FFFFFFFF" Stroke="#FFFFFFFF" StrokeThickness="2" StrokeMiterLimit="4" Data="m -31 55.5 a 6.5 6.5 0 1 1 -13 0 6.5 6.5 0 1 1 13 0 z"><!--path--><Path.RenderTransform><MatrixTransform Matrix="0,-1,1,0,34.49999,945.86219"/></Path.RenderTransform></Path><Path xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" Name="path3776" Fill="#FFFFFFFF" Stroke="#FFFFFFFF" StrokeThickness="2" StrokeMiterLimit="4" Data="m -31 55.5 a 6.5 6.5 0 1 1 -13 0 6.5 6.5 0 1 1 13 0 z"><!--path--><Path.RenderTransform><MatrixTransform Matrix="0,-1,1,0,63.99999,920.36219"/></Path.RenderTransform></Path><Path xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" Name="path3778" Fill="#FFFFFFFF" Stroke="#FFFFFFFF" StrokeThickness="2" StrokeMiterLimit="4" Data="m -31 55.5 a 6.5 6.5 0 1 1 -13 0 6.5 6.5 0 1 1 13 0 z"><!--path--><Path.RenderTransform><MatrixTransform Matrix="0,-1,1,0,80.49999,884.36219"/></Path.RenderTransform></Path></Canvas></Canvas></Canvas>
+<Canvas xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+         xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+         Width="200" Height="100">
+  <Canvas Width="200" Height="100">
+    <Canvas.Clip>
+      <RectangleGeometry Rect="0,0,200,100" />
+    </Canvas.Clip>
+    <Canvas>
+      <Canvas.RenderTransform>
+        <MatrixTransform Matrix="1,0,0,1,-0.98718,-1" />
+      </Canvas.RenderTransform>
+      <Canvas>
+        <Canvas.RenderTransform>
+          <MatrixTransform Matrix="1,0,0,1,50.48719,-901.86219" />
+        </Canvas.RenderTransform>
+        <Canvas>
+          <Canvas.RenderTransform>
+            <MatrixTransform Matrix="1,0,0,1,0,852.36218" />
+          </Canvas.RenderTransform>
+          <Path Data="F1 M -49.5,50.5 C -49.5,105.728 -4.952,150.5 50,150.5 C 104.952,150.5 149.5,105.728 149.5,50.5 L -49.5,50.5 Z" Fill="#FF181818" />
+        </Canvas>
+        <Canvas>
+          <Canvas.RenderTransform>
+            <MatrixTransform Matrix="0,-1,1,0,-6.00001,954.36219" />
+          </Canvas.RenderTransform>
+          <Path Data="F1 M -31,55.5 C -31,59.066 -33.934,62 -37.5,62 C -41.066,62 -44,59.066 -44,55.5 C -44,51.934 -41.066,49 -37.5,49 C -33.934,49 -31,51.934 -31,55.5 Z" Fill="#FFF1F1F1" Stroke="#FFF1F1F1" StrokeThickness="2" StrokeMiterLimit="4" />
+        </Canvas>
+        <Canvas>
+          <Canvas.RenderTransform>
+            <MatrixTransform Matrix="0,-1,1,0,-45.00001,945.86219" />
+          </Canvas.RenderTransform>
+          <Path Data="F1 M -31,55.5 C -31,59.066 -33.934,62 -37.5,62 C -41.066,62 -44,59.066 -44,55.5 C -44,51.934 -41.066,49 -37.5,49 C -33.934,49 -31,51.934 -31,55.5 Z" Fill="#FFF1F1F1" Stroke="#FFF1F1F1" StrokeThickness="2" StrokeMiterLimit="4" />
+        </Canvas>
+        <Canvas>
+          <Canvas.RenderTransform>
+            <MatrixTransform Matrix="0,-1,1,0,-76.50001,920.36219" />
+          </Canvas.RenderTransform>
+          <Path Data="F1 M -31,55.5 C -31,59.066 -33.934,62 -37.5,62 C -41.066,62 -44,59.066 -44,55.5 C -44,51.934 -41.066,49 -37.5,49 C -33.934,49 -31,51.934 -31,55.5 Z" Fill="#FFF1F1F1" Stroke="#FFF1F1F1" StrokeThickness="2" StrokeMiterLimit="4" />
+        </Canvas>
+        <Canvas>
+          <Canvas.RenderTransform>
+            <MatrixTransform Matrix="0,-1,1,0,-93.50001,884.36219" />
+          </Canvas.RenderTransform>
+          <Path Data="F1 M -31,55.5 C -31,59.066 -33.934,62 -37.5,62 C -41.066,62 -44,59.066 -44,55.5 C -44,51.934 -41.066,49 -37.5,49 C -33.934,49 -31,51.934 -31,55.5 Z" Fill="#FFF1F1F1" Stroke="#FFF1F1F1" StrokeThickness="2" StrokeMiterLimit="4" />
+        </Canvas>
+        <Canvas>
+          <Canvas.RenderTransform>
+            <MatrixTransform Matrix="0,-1,1,0,34.49999,945.86219" />
+          </Canvas.RenderTransform>
+          <Path Data="F1 M -31,55.5 C -31,59.066 -33.934,62 -37.5,62 C -41.066,62 -44,59.066 -44,55.5 C -44,51.934 -41.066,49 -37.5,49 C -33.934,49 -31,51.934 -31,55.5 Z" Fill="#FFF1F1F1" Stroke="#FFF1F1F1" StrokeThickness="2" StrokeMiterLimit="4" />
+        </Canvas>
+        <Canvas>
+          <Canvas.RenderTransform>
+            <MatrixTransform Matrix="0,-1,1,0,63.99999,920.36219" />
+          </Canvas.RenderTransform>
+          <Path Data="F1 M -31,55.5 C -31,59.066 -33.934,62 -37.5,62 C -41.066,62 -44,59.066 -44,55.5 C -44,51.934 -41.066,49 -37.5,49 C -33.934,49 -31,51.934 -31,55.5 Z" Fill="#FFF1F1F1" Stroke="#FFF1F1F1" StrokeThickness="2" StrokeMiterLimit="4" />
+        </Canvas>
+        <Canvas>
+          <Canvas.RenderTransform>
+            <MatrixTransform Matrix="0,-1,1,0,80.49999,884.36219" />
+          </Canvas.RenderTransform>
+          <Path Data="F1 M -31,55.5 C -31,59.066 -33.934,62 -37.5,62 C -41.066,62 -44,59.066 -44,55.5 C -44,51.934 -41.066,49 -37.5,49 C -33.934,49 -31,51.934 -31,55.5 Z" Fill="#FFF1F1F1" Stroke="#FFF1F1F1" StrokeThickness="2" StrokeMiterLimit="4" />
+        </Canvas>
+      </Canvas>
+    </Canvas>
+    <Canvas>
+      <Canvas.RenderTransform>
+        <MatrixTransform Matrix="1,0,0,1,12,3.336528" />
+      </Canvas.RenderTransform>
+      <Canvas>
+        <Canvas.RenderTransform>
+          <MatrixTransform Matrix="1,0,0,1,0,-1" />
+        </Canvas.RenderTransform>
+        <Path Data="F1 M 10.391,11.846 C 10.779,11.846 11.106,11.519 11.106,11.131 L 11.106,4.641 L 14.961,11.482 C 15.09,11.713 15.363,11.846 15.584,11.846 L 15.942,11.846 C 16.374,11.846 16.657,11.438 16.657,11.131 L 16.657,2.55 C 16.657,2.162 16.33,1.835 15.942,1.835 C 15.553,1.835 15.226,2.162 15.226,2.55 L 15.226,9.04 L 11.372,2.199 C 11.263,2.005 11.014,1.835 10.749,1.835 L 10.391,1.835 C 10.085,1.835 9.676,2.117 9.676,2.55 L 9.676,11.131 C 9.676,11.519 10.003,11.846 10.391,11.846 Z" Fill="#FFF1F1F1" />
+      </Canvas>
+      <Canvas>
+        <Canvas.RenderTransform>
+          <MatrixTransform Matrix="1,0,0,1,0,-1" />
+        </Canvas.RenderTransform>
+        <Path Data="F1 M 21.884,1.835 C 19.592,1.835 18.087,4.28 18.087,6.84 C 18.087,9.405 19.602,11.846 21.894,11.846 C 24.186,11.846 25.691,9.401 25.691,6.84 C 25.691,4.276 24.175,1.835 21.884,1.835 Z M 21.884,3.265 C 22.99,3.265 24.261,4.671 24.261,6.84 C 24.261,9.013 23.001,10.416 21.894,10.416 C 20.787,10.416 19.517,9.01 19.517,6.84 C 19.517,4.668 20.777,3.265 21.884,3.265 Z" Fill="#FFF1F1F1" />
+      </Canvas>
+      <Canvas>
+        <Canvas.RenderTransform>
+          <MatrixTransform Matrix="1,0,0,1,0,-1" />
+        </Canvas.RenderTransform>
+        <Path Data="F1 M 28.701,9.067 L 28.527,8.4 C 28.446,8.08 28.146,7.862 27.829,7.862 C 27.771,7.862 27.713,7.869 27.659,7.882 C 27.335,7.964 27.121,8.264 27.121,8.584 C 27.121,8.642 27.128,8.7 27.145,8.754 L 27.308,9.398 C 27.642,10.893 29.174,11.846 30.829,11.846 C 32.668,11.846 34.411,10.634 34.411,8.839 C 34.411,7.045 32.668,5.829 30.829,5.829 L 30.587,5.829 C 29.44,5.829 28.769,5.111 28.769,4.549 C 28.769,3.987 29.44,3.265 30.587,3.265 C 31.384,3.265 32.007,3.643 32.259,4.055 C 32.29,4.133 32.368,4.358 32.413,4.651 C 32.464,5.002 32.777,5.264 33.121,5.264 C 33.155,5.264 33.189,5.26 33.226,5.254 C 33.574,5.203 33.836,4.893 33.836,4.549 C 33.836,4.515 33.833,4.481 33.829,4.443 C 33.744,3.868 33.574,3.49 33.553,3.442 C 33.547,3.425 33.536,3.401 33.526,3.384 C 32.978,2.414 31.83,1.835 30.587,1.835 C 28.939,1.835 27.339,2.907 27.339,4.549 C 27.339,6.19 28.939,7.259 30.587,7.259 L 30.829,7.259 C 32.154,7.259 32.981,8.104 32.981,8.839 C 32.981,9.575 32.154,10.416 30.829,10.416 C 29.661,10.416 28.844,9.721 28.701,9.067 Z" Fill="#FFF1F1F1" />
+      </Canvas>
+      <Canvas>
+        <Canvas.RenderTransform>
+          <MatrixTransform Matrix="1,0,0,1,0,-1" />
+        </Canvas.RenderTransform>
+        <Path Data="F1 M 35.842,11.131 C 35.842,11.438 36.124,11.846 36.557,11.846 L 42.107,11.846 C 42.414,11.846 42.822,11.564 42.822,11.131 L 42.822,11.128 C 42.822,10.821 42.54,10.413 42.107,10.413 L 37.275,10.413 L 37.275,7.29 L 40.333,7.29 C 40.64,7.29 41.048,7.007 41.048,6.575 L 41.048,6.571 C 41.048,6.265 40.766,5.856 40.333,5.856 L 37.275,5.856 L 37.275,3.268 L 41.876,3.268 C 42.182,3.268 42.591,2.986 42.591,2.553 L 42.591,2.55 C 42.591,2.243 42.308,1.835 41.876,1.835 L 36.557,1.835 C 36.25,1.835 35.842,2.117 35.842,2.55 L 35.842,11.131 Z" Fill="#FFF1F1F1" />
+      </Canvas>
+      <Canvas>
+        <Canvas.RenderTransform>
+          <MatrixTransform Matrix="1,0,0,1,0,-5" />
+        </Canvas.RenderTransform>
+        <Path Data="F1 M 19.396,18.064 C 19.008,18.064 18.681,18.391 18.681,18.779 L 18.681,25.062 C 18.681,26.839 20.36,28.075 22.171,28.075 C 23.983,28.075 25.662,26.839 25.662,25.062 L 25.662,18.779 C 25.662,18.391 25.335,18.064 24.947,18.064 C 24.558,18.064 24.232,18.391 24.232,18.779 L 24.232,25.062 C 24.232,25.825 23.425,26.645 22.171,26.645 C 20.918,26.645 20.111,25.825 20.111,25.062 L 20.111,18.779 C 20.111,18.391 19.784,18.064 19.396,18.064 Z" Fill="#FFF1F1F1" />
+      </Canvas>
+      <Canvas>
+        <Canvas.RenderTransform>
+          <MatrixTransform Matrix="1,0,0,1,0,-5" />
+        </Canvas.RenderTransform>
+        <Path Data="F1 M 28.522,22.62 L 28.522,19.494 L 31.042,19.494 C 31.72,19.494 32.387,20.134 32.387,21.057 C 32.387,21.98 31.72,22.62 31.042,22.62 L 28.522,22.62 Z M 28.522,24.05 L 31.042,24.05 C 32.632,24.05 33.817,22.648 33.817,21.057 C 33.817,19.467 32.632,18.064 31.042,18.064 L 27.807,18.064 C 27.501,18.064 27.092,18.347 27.092,18.779 L 27.092,27.36 C 27.092,27.749 27.419,28.075 27.807,28.075 C 28.195,28.075 28.522,27.749 28.522,27.36 L 28.522,24.05 Z" Fill="#FFF1F1F1" />
+      </Canvas>
+    </Canvas>
+    <Canvas>
+      <Canvas.RenderTransform>
+        <MatrixTransform Matrix="1,0,0,1,-4,3" />
+      </Canvas.RenderTransform>
+      <Canvas>
+        <Canvas.RenderTransform>
+          <MatrixTransform Matrix="1,0,0,1,0,-1" />
+        </Canvas.RenderTransform>
+        <Path Data="F1 M 146.474,12.183 C 146.862,12.183 147.189,11.856 147.189,11.468 L 147.189,4.977 L 151.043,11.818 C 151.173,12.05 151.445,12.183 151.667,12.183 L 152.024,12.183 C 152.457,12.183 152.739,11.774 152.739,11.468 L 152.739,2.886 C 152.739,2.498 152.412,2.171 152.024,2.171 C 151.636,2.171 151.309,2.498 151.309,2.886 L 151.309,9.377 L 147.454,2.536 C 147.345,2.342 147.097,2.171 146.831,2.171 L 146.474,2.171 C 146.167,2.171 145.759,2.454 145.759,2.886 L 145.759,11.468 C 145.759,11.856 146.085,12.183 146.474,12.183 Z" Fill="#FFF1F1F1" />
+      </Canvas>
+      <Canvas>
+        <Canvas.RenderTransform>
+          <MatrixTransform Matrix="1,0,0,1,0,-1" />
+        </Canvas.RenderTransform>
+        <Path Data="F1 M 157.966,2.171 C 155.675,2.171 154.169,4.616 154.169,7.177 C 154.169,9.741 155.685,12.183 157.976,12.183 C 160.268,12.183 161.773,9.738 161.773,7.177 C 161.773,4.613 160.258,2.171 157.966,2.171 Z M 157.966,3.602 C 159.073,3.602 160.343,5.008 160.343,7.177 C 160.343,9.35 159.083,10.752 157.976,10.752 C 156.87,10.752 155.6,9.346 155.6,7.177 C 155.6,5.004 156.86,3.602 157.966,3.602 Z" Fill="#FFF1F1F1" />
+      </Canvas>
+      <Canvas>
+        <Canvas.RenderTransform>
+          <MatrixTransform Matrix="1,0,0,1,0,-1" />
+        </Canvas.RenderTransform>
+        <Path Data="F1 M 164.783,9.404 L 164.61,8.737 C 164.528,8.417 164.228,8.199 163.912,8.199 C 163.854,8.199 163.796,8.205 163.741,8.219 C 163.418,8.301 163.203,8.6 163.203,8.92 C 163.203,8.978 163.21,9.036 163.227,9.091 L 163.391,9.734 C 163.724,11.229 165.257,12.183 166.912,12.183 C 168.751,12.183 170.494,10.97 170.494,9.176 C 170.494,7.381 168.751,6.166 166.912,6.166 L 166.67,6.166 C 165.522,6.166 164.852,5.447 164.852,4.885 C 164.852,4.323 165.522,3.602 166.67,3.602 C 167.467,3.602 168.09,3.98 168.342,4.392 C 168.373,4.47 168.451,4.695 168.495,4.987 C 168.546,5.338 168.86,5.6 169.203,5.6 C 169.238,5.6 169.272,5.597 169.309,5.59 C 169.656,5.539 169.919,5.229 169.919,4.885 C 169.919,4.851 169.915,4.817 169.912,4.78 C 169.827,4.204 169.656,3.826 169.636,3.779 C 169.629,3.762 169.619,3.738 169.609,3.721 C 169.06,2.75 167.913,2.171 166.67,2.171 C 165.022,2.171 163.421,3.244 163.421,4.885 C 163.421,6.527 165.022,7.596 166.67,7.596 L 166.912,7.596 C 168.236,7.596 169.064,8.44 169.064,9.176 C 169.064,9.911 168.236,10.752 166.912,10.752 C 165.744,10.752 164.927,10.058 164.783,9.404 Z" Fill="#FFF1F1F1" />
+      </Canvas>
+      <Canvas>
+        <Canvas.RenderTransform>
+          <MatrixTransform Matrix="1,0,0,1,0,-1" />
+        </Canvas.RenderTransform>
+        <Path Data="F1 M 171.924,11.468 C 171.924,11.774 172.207,12.183 172.639,12.183 L 178.19,12.183 C 178.496,12.183 178.905,11.9 178.905,11.468 L 178.905,11.464 C 178.905,11.158 178.622,10.749 178.19,10.749 L 173.358,10.749 L 173.358,7.626 L 176.416,7.626 C 176.722,7.626 177.131,7.344 177.131,6.911 L 177.131,6.908 C 177.131,6.602 176.848,6.193 176.416,6.193 L 173.358,6.193 L 173.358,3.605 L 177.958,3.605 C 178.265,3.605 178.673,3.322 178.673,2.89 L 178.673,2.886 C 178.673,2.58 178.391,2.171 177.958,2.171 L 172.639,2.171 C 172.333,2.171 171.924,2.454 171.924,2.886 L 171.924,11.468 Z" Fill="#FFF1F1F1" />
+      </Canvas>
+      <Canvas>
+        <Canvas.RenderTransform>
+          <MatrixTransform Matrix="1,0,0,1,0,-5" />
+        </Canvas.RenderTransform>
+        <Path Data="F1 M 154.682,27.697 C 154.682,28.003 154.965,28.412 155.397,28.412 L 157.774,28.412 C 160.066,28.412 161.571,25.967 161.571,23.406 C 161.571,20.846 160.066,18.401 157.774,18.401 C 156.075,18.401 155.4,18.397 155.4,18.397 C 155.087,18.397 154.682,18.68 154.682,19.112 L 154.682,27.697 Z M 156.112,26.982 L 156.112,19.831 L 157.774,19.831 C 158.881,19.831 160.14,21.234 160.14,23.406 C 160.14,25.579 158.881,26.982 157.774,26.982 L 156.112,26.982 Z" Fill="#FFF1F1F1" />
+      </Canvas>
+      <Canvas>
+        <Canvas.RenderTransform>
+          <MatrixTransform Matrix="1,0,0,1,0,-5" />
+        </Canvas.RenderTransform>
+        <Path Data="F1 M 163.716,28.412 C 164.104,28.412 164.431,28.085 164.431,27.697 L 164.431,21.207 L 168.286,28.048 C 168.415,28.279 168.688,28.412 168.909,28.412 L 169.266,28.412 C 169.699,28.412 169.982,28.003 169.982,27.697 L 169.982,19.116 C 169.982,18.728 169.655,18.401 169.266,18.401 C 168.878,18.401 168.551,18.728 168.551,19.116 L 168.551,25.606 L 164.697,18.765 C 164.588,18.571 164.339,18.401 164.073,18.401 L 163.716,18.401 C 163.409,18.401 163.001,18.683 163.001,19.116 L 163.001,27.697 C 163.001,28.085 163.328,28.412 163.716,28.412 Z" Fill="#FFF1F1F1" />
+      </Canvas>
+    </Canvas>
+  </Canvas>
+</Canvas>
