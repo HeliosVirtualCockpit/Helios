@@ -114,6 +114,8 @@ namespace GadrocsWorkshop.Helios
 
             LoadPlugins(execAssembly);
 
+            ConfigManager.ModuleManager.ResolveEditorPatterns();
+
             if (RenderCapability.Tier == 0)
             {
                 Logger.Warn("Hardware rendering is not available on this machine.  Helios will consume large amounts of CPU.");

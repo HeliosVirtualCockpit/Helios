@@ -22,7 +22,7 @@ namespace GadrocsWorkshop.Helios.Gauges.AH64D.FAT
     using System.Windows.Media;
 
     [HeliosControl("Helios.AH64D.FAT", "Free Air Temp Gauge", "AH-64D", typeof(GaugeRenderer),HeliosControlFlags.NotShownInUI)]
-    public class FAT : BaseGauge
+    public class FAT : BaseGaugeWithLayerHiding
     {
         private HeliosValue _FreeAirTemp;
         private GaugeNeedle _needle;

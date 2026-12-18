@@ -22,7 +22,7 @@ namespace GadrocsWorkshop.Helios.Gauges.UH60L.Instruments
     using System.Windows.Media;
 
     [HeliosControl("Helios.UH60L.VVI.Indicator", "Vertical Velocity Indicator Instrument", "UH-60L Blackhawk", typeof(GaugeRenderer), HeliosControlFlags.NotShownInUI)]
-    public class VVIInstrument : BaseGauge
+    public class VVIInstrument : BaseGaugeWithLayerHiding
     {
         private HeliosValue _VVIPosition;
         private GaugeNeedle _needle;

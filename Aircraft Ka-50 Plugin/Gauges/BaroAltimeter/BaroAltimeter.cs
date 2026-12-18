@@ -20,7 +20,7 @@ namespace GadrocsWorkshop.Helios.Gauges.KA_50.BaroAltimeter
     using System.Windows;
 
     [HeliosControl("Helios.KA50.BarometricAltimeter", "Barometric Altimeter", "Ka-50 Black Shark", typeof(GaugeRenderer))]
-    public class BarometricAltimeter : BaseGauge
+    public class BarometricAltimeter : BaseGaugeWithLayerHiding
     {
         private GaugeNeedle _qfeCard;
         private GaugeNeedle _shortNeedle;

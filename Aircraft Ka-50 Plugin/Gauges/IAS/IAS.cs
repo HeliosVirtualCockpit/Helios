@@ -20,7 +20,7 @@ namespace GadrocsWorkshop.Helios.Gauges.KA_50.IAS
     using System.Windows;
 
     [HeliosControl("Helios.KA50.IAS", "IAS", "Ka-50 Black Shark", typeof(GaugeRenderer))]
-    public class IAS : BaseGauge
+    public class IAS : BaseGaugeWithLayerHiding
     {
         private GaugeNeedle _needle;
         private CalibrationPointCollectionDouble _needleCalibration;

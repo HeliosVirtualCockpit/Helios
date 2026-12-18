@@ -21,7 +21,7 @@ namespace GadrocsWorkshop.Helios.Gauges.A_10.HSI
     using System.Windows.Media;
 
     [HeliosControl("Helios.A10.HSI", "HSI", "A-10 Gauges", typeof(GaugeRenderer),HeliosControlFlags.NotShownInUI)]
-    public class HSI : BaseGauge
+    public class HSI : BaseGaugeWithLayerHiding
     {
         private HeliosValue _bearing1;
         private HeliosValue _bearing2;

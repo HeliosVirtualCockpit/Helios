@@ -21,7 +21,7 @@ namespace GadrocsWorkshop.Helios.Gauges.AV8B
     using System.Windows.Media;
 
     [HeliosControl("Helios.AV8B.SAI.V1", "SAI Gauge (V1)", "AV-8B Harrier", typeof(GaugeRenderer), HeliosControlFlags.NotShownInUI)]
-    public class SAI_V1 : BaseGauge
+    public class SAI_V1 : BaseGaugeWithLayerHiding
     {
         private HeliosValue _pitch;
         private HeliosValue _roll;

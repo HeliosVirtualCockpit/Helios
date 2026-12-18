@@ -22,7 +22,7 @@ namespace GadrocsWorkshop.Helios.Gauges.AH64D.Altimeter
     using System.Windows.Media;
 
     [HeliosControl("Helios.AH64D.Altimeter", "Standby Altimeter", "AH-64D", typeof(GaugeRenderer),HeliosControlFlags.NotShownInUI)]
-    public class Altimeter : BaseGauge
+    public class Altimeter : BaseGaugeWithLayerHiding
     {
         private HeliosValue _altitude;
         private HeliosValue _airPressure;

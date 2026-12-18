@@ -20,7 +20,7 @@ namespace GadrocsWorkshop.Helios.Gauges.KA_50.VVI
     using System.Windows;
 
     [HeliosControl("Helios.KA50.VVI", "VVI", "Ka-50 Black Shark", typeof(GaugeRenderer))]
-    public class VVI : BaseGauge
+    public class VVI : BaseGaugeWithLayerHiding
     {
         private GaugeNeedle _needle;
         private CalibrationPointCollectionDouble _needleCalibration;

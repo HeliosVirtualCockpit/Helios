@@ -21,7 +21,7 @@ namespace GadrocsWorkshop.Helios.Gauges.AV8B
     using System.Windows.Media;
 
     [HeliosControl("Helios.AV8B.Altimeter", "Altimeter", "AV-8B Harrier", typeof(GaugeRenderer), HeliosControlFlags.NotShownInUI)]
-    public class Altimeter : BaseGauge
+    public class Altimeter : BaseGaugeWithLayerHiding
     {
         private HeliosValue _altitdue;
         private HeliosValue _airPressure;

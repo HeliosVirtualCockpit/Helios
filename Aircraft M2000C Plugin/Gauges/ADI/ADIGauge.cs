@@ -26,7 +26,7 @@ namespace GadrocsWorkshop.Helios.Gauges.M2000C.ADI
 
 
     [HeliosControl("Helios.M2000C.ADI.Gauge", "ADI", "M-2000C", typeof(GaugeRenderer),HeliosControlFlags.NotShownInUI)]
-    public class ADIGauge : BaseGauge
+    public class ADIGauge : BaseGaugeWithLayerHiding
     {
         private HeliosValue _pitch;
         private HeliosValue _roll;

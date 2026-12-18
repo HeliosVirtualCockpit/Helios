@@ -25,7 +25,7 @@ namespace GadrocsWorkshop.Helios.Gauges.F15E.Instruments.ADI
     using System.Windows.Media.Media3D;
 
     [HeliosControl("Helios.F15E.Instruments.ADI", "ADI", "F-15E Strike Eagle", typeof(GaugeRenderer),HeliosControlFlags.NotShownInUI)]
-    public class ADIGauge : BaseGauge
+    public class ADIGauge : BaseGaugeWithLayerHiding
     {
         private HeliosValue _pitch;
         private HeliosValue _roll;

@@ -14,8 +14,8 @@
 //  You should have received a copy of the GNU General Public License
 //  along with this program.  If not, see <http://www.gnu.org/licenses/>.
 
-using System.Linq;
 using GadrocsWorkshop.Helios.Tools;
+using System.Linq;
 
 namespace GadrocsWorkshop.Helios
 {
@@ -23,7 +23,9 @@ namespace GadrocsWorkshop.Helios
     using GadrocsWorkshop.Helios.Windows.Controls;
     using System;
     using System.Collections.Generic;
+    using System.ComponentModel;
     using System.Reflection;
+    using System.Text.RegularExpressions;
 
     /// <summary>
     /// ModuleManager gives access to all plugin component (Controls, Interfaces, Converters and Property Editors).
@@ -204,7 +206,6 @@ namespace GadrocsWorkshop.Helios
                             }
                         }
                     }
-
                 }
             }
             catch (ReflectionTypeLoadException e)
@@ -216,7 +217,52 @@ namespace GadrocsWorkshop.Helios
                 Logger.Error(e, "Failed adding module " + asm.FullName);
             }
         }
-
+        /// <summary>
+        /// Resolves PropertyEditor types which are patterns rather than unique values
+        /// </summary>
+        /// <remarks>Generally this needs to be called after all of the modules and plugins have been loaded
+        /// otherwise finding all of the controls matching the pattern may result in partial results.
+        /// This is called from HeliosInit.</remarks>
+        public void ResolveEditorPatterns()
+        {
+            // resolve pattern matching PropertyEditors
+            List<HeliosPropertyEditorDescriptorCollection> addPropertyEditorDescriptors = _propertyEditors.Values.ToList();
+            foreach (HeliosPropertyEditorDescriptorCollection editor in addPropertyEditorDescriptors)
+            {
+                foreach (HeliosPropertyEditorDescriptor editorDescriptor in editor)
+                {
+                    if (editorDescriptor.IsPattern)
+                    {
+                        HeliosPropertyEditorDescriptor hped;
+                        // find all of the control descriptors which match the pattern
+                        Regex regex = new Regex(editorDescriptor.TypeIdentifier, RegexOptions.IgnoreCase | RegexOptions.CultureInvariant);
+                        string pattern = editorDescriptor.TypeIdentifier;
+                        foreach (HeliosDescriptor controlDescriptor in ControlDescriptors)
+                        {
+                            if (regex.Match(controlDescriptor.TypeIdentifier).Success)
+                            {
+                                hped = editorDescriptor;
+                                hped.TypeIdentifier = controlDescriptor.TypeIdentifier;
+                                hped.IsPattern = false;
+                                HeliosPropertyEditorDescriptorCollection editors;
+                                if (_propertyEditors.ContainsKey(controlDescriptor.TypeIdentifier))
+                                {
+                                    editors = _propertyEditors[controlDescriptor.TypeIdentifier];
+                                }
+                                else
+                                {
+                                    editors = new HeliosPropertyEditorDescriptorCollection();
+                                    _propertyEditors.Add(controlDescriptor.TypeIdentifier, editors);
+                                }
+                                Logger.Debug($@"PropertyEditor Pattern {pattern} matched control {controlDescriptor.TypeIdentifier}");
+                                editors.Add(hped);
+                            }
+                        }
+                        _propertyEditors.Remove(editorDescriptor.TypeIdentifier);
+                    }
+                }
+            }
+        }
         public IEnumerable<HeliosCapabilityEditorDescriptor> GetCapabilityEditors(HeliosVisual visual)
         {
             // NOTE: we could check for each interface and keep a list of editors for that interface, but that

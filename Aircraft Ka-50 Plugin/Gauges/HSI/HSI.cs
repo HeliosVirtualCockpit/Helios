@@ -21,7 +21,7 @@ namespace GadrocsWorkshop.Helios.Gauges.KA_50.HSI
     using System.Windows.Media;
 
     [HeliosControl("Helios.KA50.HSI", "HSI", "Ka-50 Black Shark", typeof(GaugeRenderer))]
-    public class HSI : BaseGauge
+    public class HSI : BaseGaugeWithLayerHiding
     {
         private GaugeNeedle _longDeviationNeedle;
         private GaugeNeedle _latDeviationNeedle;

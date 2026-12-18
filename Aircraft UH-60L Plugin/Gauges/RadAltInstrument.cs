@@ -21,7 +21,7 @@ namespace GadrocsWorkshop.Helios.Gauges.UH60L.Instruments
     using System.Windows.Media;
 
     [HeliosControl("Helios.UH60L.RadAlt.Instrument", "RADAR Altimeter Instrument", "UH-60L Blackhawk", typeof(GaugeRenderer),HeliosControlFlags.NotShownInUI)]
-    public class RadAltInstrument : BaseGauge
+    public class RadAltInstrument : BaseGaugeWithLayerHiding
     {
         private HeliosValue _altitude;
         private GaugeNeedle _needle;

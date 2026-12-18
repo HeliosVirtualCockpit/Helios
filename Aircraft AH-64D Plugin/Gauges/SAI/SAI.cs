@@ -17,15 +17,17 @@
 namespace GadrocsWorkshop.Helios.Gauges.AH64D.SAI
 {
     using GadrocsWorkshop.Helios.ComponentModel;
+    using GadrocsWorkshop.Helios.Controls.Capabilities;
     using GadrocsWorkshop.Helios.Util;
     using System;
+    using System.ComponentModel;
     using System.Globalization;
     using System.Windows;
-    using System.Windows.Media;
     using System.Windows.Media.Media3D;
+    using System.Xml;
 
     [HeliosControl("Helios.AH64D.SAI", "Standby Attitude Indicator", "AH-64D Apache", typeof(GaugeRenderer), HeliosControlFlags.NotShownInUI)]
-    public class SAI : BaseGauge
+    public class SAI : BaseGaugeWithLayerHiding
     {
         private HeliosValue _pitch;
         private HeliosValue _roll;
@@ -124,7 +126,6 @@ namespace GadrocsWorkshop.Helios.Gauges.AH64D.SAI
             _rotationValue = new HeliosValue(this, new BindingValue(""), "Standby Attitude Indicator", "ADI ball rotation", "X/Y/Z angle changes for the ADI ball.", "Text containing three numbers x;y;z", BindingValueUnits.Text);
             _rotationValue.Execute += new HeliosActionHandler(Rotation_Execute);
             Actions.Add(_rotationValue);
-
         }
 
 
@@ -215,6 +216,5 @@ namespace GadrocsWorkshop.Helios.Gauges.AH64D.SAI
             _offFlag.SetValue(new BindingValue(false), true);
             _pitchAdjustment.SetValue(new BindingValue(0d), true);
         }
-
     }
 }

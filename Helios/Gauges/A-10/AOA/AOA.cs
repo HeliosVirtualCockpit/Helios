@@ -22,7 +22,7 @@ namespace GadrocsWorkshop.Helios.Gauges.A_10.ADI
 
     // Annotation Indicating the unique name for this control, display, toolbox group, and control renderer.
     [HeliosControl("Helios.A10.AoA", "Angle of Attack", "A-10 Gauges", typeof(GaugeRenderer), HeliosControlFlags.NotShownInUI)]
-    public class AOA : BaseGauge
+    public class AOA : BaseGaugeWithLayerHiding
     {
         // Value object used to expose angle of attack rendered on the gauge
         private HeliosValue _aoa;

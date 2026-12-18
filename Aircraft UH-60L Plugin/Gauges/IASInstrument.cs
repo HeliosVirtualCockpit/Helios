@@ -22,7 +22,7 @@ namespace GadrocsWorkshop.Helios.Gauges.UH60L.Instruments
     using System.Windows.Media;
 
     [HeliosControl("Helios.UH60L.IAS.Indicator", "Indicated Air Speed Instrument", "UH-60L Blackhawk", typeof(GaugeRenderer), HeliosControlFlags.NotShownInUI)]
-    public class IASInstrument : BaseGauge
+    public class IASInstrument : BaseGaugeWithLayerHiding
     {
         private HeliosValue _iasPosition;
         private GaugeNeedle _needle;

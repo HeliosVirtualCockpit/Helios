@@ -268,7 +268,6 @@ namespace GadrocsWorkshop.Helios
         {
             TypeConverter cc = TypeDescriptor.GetConverter(typeof(Color));
             TypeConverter bc = TypeDescriptor.GetConverter(typeof(bool));
-            TypeConverter ic = TypeDescriptor.GetConverter(typeof(int));
 
             base.WriteXml(writer);
 

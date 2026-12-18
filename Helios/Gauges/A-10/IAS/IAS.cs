@@ -22,7 +22,7 @@ namespace GadrocsWorkshop.Helios.Gauges.A_10.IAS
     using System.Windows.Media;
 
     [HeliosControl("Helios.A10.IAS", "IAS", "A-10 Gauges", typeof(GaugeRenderer), HeliosControlFlags.NotShownInUI)]
-    public class IAS : BaseGauge
+    public class IAS : BaseGaugeWithLayerHiding
     {
         private HeliosValue _indicatedAirSpeed;
         private HeliosValue _limitingAirSpeed;

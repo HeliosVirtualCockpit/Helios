@@ -21,7 +21,7 @@ namespace GadrocsWorkshop.Helios.Gauges.KA_50.ADI
     using System.Windows.Media;
 
     [HeliosControl("Helios.KA50.ADI", "ADI", "Ka-50 Black Shark", typeof(GaugeRenderer))]
-    public class ADI : BaseGauge
+    public class ADI : BaseGaugeWithLayerHiding
     {
         GaugeNeedle _pitchBallNeedle;
         GaugeNeedle _bankSteeringBarNeedle;

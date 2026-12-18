@@ -22,7 +22,7 @@ namespace GadrocsWorkshop.Helios.Gauges.CH47F.FAT
     using System.Windows.Media;
 
     [HeliosControl("Helios.CH47F.FAT", "Free Air Temp Gauge", "CH-47F Chinook", typeof(GaugeRenderer),HeliosControlFlags.None)]
-    public class FAT : BaseGauge
+    public class FAT : BaseGaugeWithLayerHiding
     {
         private HeliosValue _FreeAirTemp;
         private GaugeNeedle _needle;

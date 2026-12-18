@@ -22,7 +22,7 @@ namespace GadrocsWorkshop.Helios.Gauges.AV8B
 
     // Annotation Indicating the unique name for this control, display, toolbox group, and control renderer.
     [HeliosControl("Helios.AV8B.AoA", "AV-8B Angle of Attack", "AV-8B Harrier", typeof(GaugeRenderer), HeliosControlFlags.NotShownInUI)]
-    public class AOA : BaseGauge
+    public class AOA : BaseGaugeWithLayerHiding
     {
         // Value object used to expose angle of attack rendered on the gauge
         private HeliosValue _aoa;

@@ -21,7 +21,7 @@ namespace GadrocsWorkshop.Helios.Gauges.F15E.Clock
     using System.Windows.Media;
 
     [HeliosControl("Helios.F15E.ClockGauge", "Clock Face", "F-15E Strike Eagle", typeof(GaugeRenderer),HeliosControlFlags.NotShownInUI)]
-    public class ClockGauge : BaseGauge
+    public class ClockGauge : BaseGaugeWithLayerHiding
     {
         private GaugeNeedle _clockHoursNeedle;
         private GaugeNeedle _clockMinutesNeedle;

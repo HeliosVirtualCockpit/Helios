@@ -102,6 +102,7 @@
     <Compile Include="Controls\AlternateImageAppearanceEditor.xaml.cs">
       <DependentUpon>AlternateImageAppearanceEditor.xaml</DependentUpon>
     </Compile>
+    <Compile Include="Controls\Capabilities\IGaugeImageHider.cs" />
     <Compile Include="Controls\Capabilities\ITextControl.cs" />
     <Compile Include="Controls\RotaryClickBehaviorEditor.xaml.cs">
       <DependentUpon>RotaryClickBehaviorEditor.xaml</DependentUpon>
@@ -129,6 +130,10 @@
     <Compile Include="Controls\FourWayToggleSwitchOrientation.cs" />
     <Compile Include="EnumToNegativeIntConverter.cs" />
     <Compile Include="EnumToIntConverter.cs" />
+    <Compile Include="Gauges\BaseGaugeImageHidingAppearanceEditor.xaml.cs">
+      <DependentUpon>BaseGaugeImageHidingAppearanceEditor.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Gauges\BaseGaugeWithLayerHiding.cs" />
     <Compile Include="Gauges\IGaugeOpacity.cs" />
     <Compile Include="Gauges\IGauge3d.cs" />
     <Compile Include="Controls\Capabilities\IRefreshableImage.cs" />
@@ -1014,6 +1019,10 @@
       <Generator>MSBuild:Compile</Generator>
       <SubType>Designer</SubType>
     </Resource>
+    <Page Include="Gauges\BaseGaugeImageHidingAppearanceEditor.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
     <Page Include="Interfaces\DCS\Common\RemoteConfigurationSection.xaml">
       <Generator>MSBuild:Compile</Generator>
       <SubType>Designer</SubType>

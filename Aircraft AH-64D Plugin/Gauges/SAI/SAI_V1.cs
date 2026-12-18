@@ -22,7 +22,7 @@ namespace GadrocsWorkshop.Helios.Gauges.AH64D.SAI
     using System.Windows.Media;
 
     [HeliosControl("Helios.AH64D.SAI.V1", "Standby Attitude Indicator (V1)", "AH-64D Apache", typeof(GaugeRenderer),HeliosControlFlags.NotShownInUI)]
-    public class SAI_V1 : BaseGauge
+    public class SAI_V1 : BaseGaugeWithLayerHiding
     {
         private HeliosValue _pitch;
         private HeliosValue _roll;

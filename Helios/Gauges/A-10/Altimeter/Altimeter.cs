@@ -21,7 +21,7 @@ namespace GadrocsWorkshop.Helios.Gauges.A_10.ADI
     using System.Windows.Media;
 
     [HeliosControl("Helios.A10.Altimeter", "Altimeter", "A-10 Gauges", typeof(GaugeRenderer), HeliosControlFlags.NotShownInUI)]
-    public class Altimeter : BaseGauge
+    public class Altimeter : BaseGaugeWithLayerHiding
     {
         private HeliosValue _altitdue;
         private HeliosValue _airPressure;

@@ -21,7 +21,7 @@ namespace GadrocsWorkshop.Helios.Gauges.AV8B
     using System.Windows.Media;
 
     [HeliosControl("Helios.AV8B.IAS", "AV-8B Airspeed", "AV-8B Harrier", typeof(GaugeRenderer), HeliosControlFlags.NotShownInUI)]
-    public class IAS : BaseGauge
+    public class IAS : BaseGaugeWithLayerHiding
     {
         private HeliosValue _indicatedAirSpeed;
         private GaugeNeedle _needle;

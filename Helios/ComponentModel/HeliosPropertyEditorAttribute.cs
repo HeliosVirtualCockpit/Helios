@@ -23,11 +23,14 @@ namespace GadrocsWorkshop.Helios.ComponentModel
     {
         /// <param name="typeIdentifier">type Identifier for one of the controls for which this property editor should be displayed</param>
         /// <param name="category">display name used for this editor section in the ui</param>
-        public HeliosPropertyEditorAttribute(string typeIdentifier, string category) : base(category)
+        /// <param name="regexPattern">indicates that the typeIdentifier is a regex pattern</param>
+        public HeliosPropertyEditorAttribute(string typeIdentifier, string category, bool regexPattern = false) : base(category)
         {
             TypeIdentifier = typeIdentifier;
+            IsPattern = regexPattern;
         }
 
-        public string TypeIdentifier { get; }
+        public string TypeIdentifier { get; set; }
+        public bool IsPattern { get; set; }
     }
 }

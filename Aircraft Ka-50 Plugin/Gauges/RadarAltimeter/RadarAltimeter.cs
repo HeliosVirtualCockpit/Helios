@@ -20,7 +20,7 @@ namespace GadrocsWorkshop.Helios.Gauges.KA_50.RadarAltimeter
     using System.Windows;
 
     [HeliosControl("Helios.KA50.RadarAltimeter", "Radar Altimeter", "Ka-50 Black Shark", typeof(GaugeRenderer))]
-    public class RadarAltimeter : BaseGauge
+    public class RadarAltimeter : BaseGaugeWithLayerHiding
     {
         private GaugeNeedle _needle;
         private GaugeNeedle _safeNeedle;

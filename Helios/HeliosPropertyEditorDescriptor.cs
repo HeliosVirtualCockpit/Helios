@@ -30,9 +30,17 @@ namespace GadrocsWorkshop.Helios
             _editorAttribute = attribute;
         }
 
-        public string TypeIdentifier => _editorAttribute.TypeIdentifier;
+        public string TypeIdentifier
+        {
+            get { return _editorAttribute.TypeIdentifier; }
+            set { _editorAttribute.TypeIdentifier = value; }
+        }
 
         public string Category => _editorAttribute.Category;
+        public bool IsPattern{
+            get { return _editorAttribute.IsPattern;}
+            set { _editorAttribute.IsPattern = value;}
+        }
 
         public HeliosPropertyEditor CreateInstance()
         {

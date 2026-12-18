@@ -50,5 +50,7 @@ namespace GadrocsWorkshop.Helios
     {
         IList<string> InterfaceKnownVehicles { get; }
         void AddSoftInterfaceKnownVehicles(List<string> vehiclesToAdd);
+        void ResolveEditorPatterns();
     }
+
 }

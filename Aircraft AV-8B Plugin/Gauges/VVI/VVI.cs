@@ -21,7 +21,7 @@ namespace GadrocsWorkshop.Helios.Gauges.AV8B
     using System.Windows;
 
     [HeliosControl("Helios.AV8B.VVI (AutoBinding)", "VVI", "AV-8B Harrier", typeof(GaugeRenderer), HeliosControlFlags.NotShownInUI)]
-    public class VVI1 : BaseGauge
+    public class VVI1 : BaseGaugeWithLayerHiding
     {
         private HeliosValue _verticalVelocity;
         private GaugeNeedle _needle;

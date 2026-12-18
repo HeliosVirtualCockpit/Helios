@@ -22,7 +22,7 @@ namespace GadrocsWorkshop.Helios.Gauges.AH64D
     using System.Windows.Media;
 
     [HeliosControl("Helios.AH64D.IAS", "Standby IAS Gauge", "AH-64D", typeof(GaugeRenderer),HeliosControlFlags.NotShownInUI)]
-    public class IAS : BaseGauge
+    public class IAS : BaseGaugeWithLayerHiding
     {
         private readonly HeliosValue _indicatedAirSpeed;
         private readonly GaugeNeedle _needle;

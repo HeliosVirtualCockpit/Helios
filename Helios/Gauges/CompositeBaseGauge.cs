@@ -15,12 +15,17 @@
 
 namespace GadrocsWorkshop.Helios.Gauges
 {
+    using GadrocsWorkshop.Helios.Controls.Capabilities;
     using System;
+    using System.ComponentModel;
+    using System.Globalization;
     using System.Windows;
+    using System.Xml;
 
-    public class CompositeBaseGauge : CompositeVisual, IGauge
+    public class CompositeBaseGauge : CompositeVisual, IGauge, IGaugeImageHider
     {
         private readonly GaugeComponentCollection _components = new GaugeComponentCollection();
+        private int _numHhiddenGaugeImages = 0;
 
         protected CompositeBaseGauge(string name, Size nativeSize)
             : base(name, nativeSize)
@@ -55,9 +60,50 @@ namespace GadrocsWorkshop.Helios.Gauges
             get => base.Height;
             set => base.Height = value;
         }
+        public int NumHiddenImages
+        {
+            get => _numHhiddenGaugeImages;
+            set
+            {
+                if (_numHhiddenGaugeImages != value)
+                {
+                    _numHhiddenGaugeImages = value;
+                    HideGaugeImage(_numHhiddenGaugeImages);
+                }
+            }
+        }
+        public int NumImages
+        {
+            get
+            {
+                int countGaugeImages = 0;
+                foreach (GaugeComponent ic in Components)
+                {
+                    if (ic is GaugeImage gImage)
+                    {
+                        countGaugeImages++;
+                    }
+                }
+                return countGaugeImages;
+            }
+
+        }
+        public bool IsGaugeHider
+        {
+            get => true;
+        }
 
         #endregion
-
+        private void HideGaugeImage(int numHiddenImages)
+        {
+            for (int i = Components.Count - 1; i >= 0; i--)
+            {
+                if (Components[i] is GaugeImage gi)
+                {
+                    gi.IsHidden = numHiddenImages-- > 0;
+                }
+            }
+        }
         void Components_CollectionChanged(object sender, System.Collections.Specialized.NotifyCollectionChangedEventArgs e)
         {
             if (e.OldItems != null)
@@ -97,5 +143,27 @@ namespace GadrocsWorkshop.Helios.Gauges
         {
             // No-Op
         }
+        public override void WriteXml(XmlWriter writer)
+        {
+            base.WriteXml(writer);
+            TypeConverter ic = TypeDescriptor.GetConverter(typeof(int));
+            if (NumHiddenImages > 0)
+            {
+                writer.WriteElementString("CountOfHiddenImages", ic.ConvertToString(null, CultureInfo.InvariantCulture, NumHiddenImages));
+            }
+        }
+
+        public override void ReadXml(XmlReader reader)
+        {
+            base.ReadXml(reader);
+            TypeConverter ic = TypeDescriptor.GetConverter(typeof(int));
+
+            if (reader.Name.Equals("CountOfHiddenImages"))
+            {
+                NumHiddenImages = (int)ic.ConvertFromString(null, CultureInfo.InvariantCulture, reader.ReadElementString("CountOfHiddenImages"));
+            }
+        }
+
+
     }
 }

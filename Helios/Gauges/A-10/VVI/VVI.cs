@@ -20,7 +20,7 @@ namespace GadrocsWorkshop.Helios.Gauges.A_10.VVI
     using System.Windows;
 
     [HeliosControl("Helios.A10.VVI", "VVI", "A-10 Gauges", typeof(GaugeRenderer), HeliosControlFlags.NotShownInUI)]
-    public class VVI : BaseGauge
+    public class VVI : BaseGaugeWithLayerHiding
     {
         private HeliosValue _verticalVelocity;
         private GaugeNeedle _needle;
